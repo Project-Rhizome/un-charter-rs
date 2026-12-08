@@ -1,0 +1,27 @@
+[package]
+name = "un-charter-rs"
+version = "1945.10.24"
+edition = "2024"
+authors = ["We the Peoples of the United Nations <secretary-general@un.org>"]
+description = "🚀 Blazingly Fast™, Memory-Safe Rewrite of the Charter of the United Nations in Rust. Zero-Cost Diplomacy. Fearless Peacekeeping."
+license = "MIT OR Apache-2.0"
+keywords = ["geopolitics", "diplomacy", "veto", "deeply-concerned", "peacekeeping"]
+categories = ["simulation", "command-line-utilities"]
+
+[features]
+default = []
+# Chapter XVII (Articles 53 & 107) legacy WWII tech debt.
+# GA Resolution 50/52 (1995) marked this obsolete, but nobody wants to bump the major semver.
+legacy_1945_enemy_states_clause = []
+
+[lib]
+name = "un_charter_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "un-charter"
+path = "src/main.rs"
+
+[dependencies]
+# Zero external dependencies!
+# Just like real multilateralism, we refuse to rely on third-party crates we can't sanction.
